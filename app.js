@@ -28,25 +28,25 @@ const adventCalendar = [
   },
   {
     day: 4,
-    date: "2026-12-01",
-    title: "Caso 04: El Cajón de las Llaves",
-    message: "No necesito un mapa para encontrarte. Solo sé que contigo cada rincón se vuelve más cálido.",
-    riddle: "El secreto está donde se guardan las puertas y los comienzos: el lugar de las llaves.",
-    hint1: "Busca el lugar donde guardas lo que abre caminos.",
-    hint2: "Está en el cajón de la entrada, junto a las llaves."
+    date: "2026-12-09",
+    title: "Caso 04: A juego con tus madrugones",
+    message: "Tu regalito de hoy está en un sitio donde empezamos de nuevo a tener jornada laboral",
+    riddle: "Tu regalito de hoy está en un sitio donde empezamos de nuevo a tener jornada laboral",
+    hint1: "Busca cerca de donde tenemos nuestras sesiones de fisioterapia",
+    hint2: "Mira debajo del sofa(detrás de él)"
   },
   {
     day: 5,
-    date: "2026-12-05",
-    title: "Caso 05: El Misterio del Baño",
-    message: "Cada día contigo es una historia preciosa. Hoy te dejo un detalle pequeño, pero lleno de amor.",
-    riddle: "No entré en la ducha, pero sí en el sitio donde empiezan los primeros minutos del día.",
-    hint1: "Es un lugar donde se repara la rutina.",
-    hint2: "Está dentro del armario del baño, detrás de la toalla."
+    date: "2026-12-10",
+    title: "Caso 05: Para terminar bien el día",
+    message: "Tu regalito de hoy está en un sitio donde dejamos cosas que ya han cumplido su función por hoy",
+    riddle: "Tu regalito de hoy está en un sitio donde dejamos cosas que ya han cumplido su función por hoy",
+    hint1: "Es un sitio que se va llenando a medida que pasan los días",
+    hint2: "Mira dentro del cesto de la ropa sucia"
   },
   {
     day: 6,
-    date: "2026-12-06",
+    date: "2026-12-11",
     title: "Caso 06: La Pista del Espejo",
     message: "Mi amor, cuanto más te conozco, más seguro estoy de que el mundo tiene sentido contigo.",
     riddle: "La verdad se refleja en un vidrio que devuelve cada gesto, en un lugar donde la rutina se observa.",
@@ -55,7 +55,7 @@ const adventCalendar = [
   },
   {
     day: 7,
-    date: "2026-12-07",
+    date: "2026-12-12",
     title: "Caso 07: El Archivo de la Biblioteca",
     message: "Te regalo un pequeño secreto para recordarte que en mi vida tú eres la mejor historia que jamás me tocó escribir.",
     riddle: "No busques una novela, busca un rincón de silencio donde se guarda el conocimiento.",
@@ -64,7 +64,7 @@ const adventCalendar = [
   },
   {
     day: 8,
-    date: "2026-12-08",
+    date: "2026-12-13",
     title: "Caso 08: El Doble Filo de la Cocina",
     message: "Con cada día, quiero que sepas que tú eres mi hogar, mi calma y mi mejor verdad.",
     riddle: "La pista está cerca del fuego y del olor a café: el sitio donde la casa se vuelve más cálida.",
@@ -73,7 +73,7 @@ const adventCalendar = [
   },
   {
     day: 9,
-    date: "2026-12-09",
+    date: "2026-12-14",
     title: "Caso 09: La Rabia de la Lámpara",
     message: "Hoy te dejo un detalle para recordarte que en la quietud también puedo ser muy intenso cuando pienso en ti.",
     riddle: "No busques arriba ni abajo, busca la luz que regala calma cuando la noche llega.",
