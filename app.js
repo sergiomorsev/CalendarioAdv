@@ -46,12 +46,12 @@ const adventCalendar = [
   },
   {
     day: 6,
-    date: "2026-12-11",
-    title: "Caso 06: La Pista del Espejo",
-    message: "Mi amor, cuanto más te conozco, más seguro estoy de que el mundo tiene sentido contigo.",
-    riddle: "La verdad se refleja en un vidrio que devuelve cada gesto, en un lugar donde la rutina se observa.",
-    hint1: "Busca el sitio donde te miras antes de salir.",
-    hint2: "Está detrás del espejo del pasillo."
+    date: "2026-12-14",
+    title: "Caso 06: Dejando huella",
+    message: "Tu regalito de hoy se esconde entre algo que solo forma parte de nuestra casa unas semanas al año",
+    riddle: "Tu regalito de hoy se esconde entre algo que solo forma parte de nuestra casa unas semanas al año",
+    hint1: "Está rodeado de luces y adornos, pero no está a sus pies",
+    hint2: "Busca entre las ramas del árbol de Navidad."
   },
   {
     day: 7,
