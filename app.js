@@ -55,12 +55,12 @@ const adventCalendar = [
   },
   {
     day: 7,
-    date: "2026-12-12",
-    title: "Caso 07: El Archivo de la Biblioteca",
-    message: "Te regalo un pequeño secreto para recordarte que en mi vida tú eres la mejor historia que jamás me tocó escribir.",
-    riddle: "No busques una novela, busca un rincón de silencio donde se guarda el conocimiento.",
-    hint1: "Es un sitio de lectura, calma y escondite.",
-    hint2: "Está entre los libros del estante inferior."
+    date: "2026-12-17",
+    title: "Caso 07: Que delisiaaa",
+    message: "Hoy tu regalito no parece un regalo, además, se encuentra cerca de algún adorno de navidad!",
+    riddle: "Hoy tu regalito no parece un regalo, además, se encuentra cerca de algún adorno de navidad!",
+    hint1: "Todas las mañanas te tomas el café ahí",
+    hint2: "Mira debajo del espejo"
   },
   {
     day: 8,
