@@ -64,12 +64,12 @@ const adventCalendar = [
   },
   {
     day: 8,
-    date: "2026-12-13",
-    title: "Caso 08: El Doble Filo de la Cocina",
-    message: "Con cada día, quiero que sepas que tú eres mi hogar, mi calma y mi mejor verdad.",
-    riddle: "La pista está cerca del fuego y del olor a café: el sitio donde la casa se vuelve más cálida.",
-    hint1: "Está cerca de la zona donde se preparan los desayunos.",
-    hint2: "Está debajo de la encimera, junto a la cafetera."
+    date: "2026-12-19",
+    title: "Caso 08: Así, si que se empieza bien",
+    message: "Hoy tu regalito se encuentra en un lugar que hace un calor insorportable de vez en cuando",
+    riddle: "Hoy tu regalito se encuentra en un lugar que hace un calor insorportable de vez en cuando",
+    hint1: "Se encuentra en un lugar donde experimentamos con la comida",
+    hint2: "Mira en el microondas"
   },
   {
     day: 9,
