@@ -73,12 +73,12 @@ const adventCalendar = [
   },
   {
     day: 9,
-    date: "2026-12-14",
-    title: "Caso 09: La Rabia de la Lámpara",
-    message: "Hoy te dejo un detalle para recordarte que en la quietud también puedo ser muy intenso cuando pienso en ti.",
-    riddle: "No busques arriba ni abajo, busca la luz que regala calma cuando la noche llega.",
-    hint1: "Está junto a la fuente de luz de la habitación.",
-    hint2: "Está detrás de la lámpara de la mesa."
+    date: "2026-12-20",
+    title: "Caso 09: Unas copitas",
+    message: "Hoy tu regalito se  encuentra en un lugar que nos protege de algo",
+    riddle: "Hoy tu regalito se  encuentra en un lugar que nos protege de algo",
+    hint1: "Tenemos muchas en casa",
+    hint2: "Esta detras de alguna cortina!"
   },
   {
     day: 10,
